@@ -45,9 +45,6 @@ A problem caught in a model takes **minutes** to fix. After fabrication, the sam
 
 *This is what happens when a learning community and an EDA platform build together.*
 
-### Acknowledgments
-Our thanks to **SUDEET Foundation** for their support, and to every mentor and student in the **DKSF** cohort who will take **Kalam-SoC** to silicon.
-
 ---
 
 ### From village to silicon. *Dream, Debug, Deliver.*

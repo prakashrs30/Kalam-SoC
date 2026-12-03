@@ -31,7 +31,8 @@ Procedure:
 	3. git add <foldername>		//staged to commit
 	4. git commit -m "Message"	//saves a permanent snapshot (checkpoint) of the changes you
 					 staged with git add into your local Git history
-	5. git remote add origin https://github.com/username/reponame		//sets the origin of the commits, and dont have to use when										     making changes the second time in same origin
+	5. git remote add origin https://github.com/username/reponame		//sets the origin of the commits, and dont have to use when 
+																		making changes the second time in same origin
 	6. git push -u origin main	//git push - push the commits to github
 					  -u       - (--set-upstream) Saves origin/main as the default target for your main branch,
 						     so next time you only need to type git push or git pull.

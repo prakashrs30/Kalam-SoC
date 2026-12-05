@@ -17,15 +17,16 @@ Procedure:
 3. Creating a repository and push via terminal
 
 Procedure:
-        1. 
-        1. mkdir <foldername>           //Creates a directory
-        2.
+        1. git c
+        2. mkdir <foldername>           //Creates a directory
+        3.
 
 4. Commit changes in the existing repo
 
 Procedure:
         1. mkdir <foldername>           //creates a directory or folder
         2. vim <filename>               //creates a file with some format..Ex: .txt .v .c .py etc.., then come back to the repo page
+	3. git init			//initialise git
         3. git add <foldername>         //staged to commit
         4. git commit -m "Message"      //saves a permanent snapshot (checkpoint) of the changes you staged with git add into your local Git history
         5. git remote add origin https://github.com/username/reponame           //sets the origin of the commits, and dont have to use when making changes the second time in same origin

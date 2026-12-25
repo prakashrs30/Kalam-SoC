@@ -14,7 +14,9 @@ module comparator #(parameter int W = 4) (
   output logic         gt
 );
   // TODO
+  always_comb begin
   assign lt = 1'b0;
   assign eq = 1'b0;
   assign gt = 1'b0;
+  end
 endmodule

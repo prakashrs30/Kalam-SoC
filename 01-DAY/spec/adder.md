@@ -18,4 +18,4 @@ R2. find the sample output in testbench and compare it with the result
 - 4, for each input range must be 0-15
 
 ## How it is tested
-- <exhaustive / random count / which checker>
+- exhaustive / random count / which checker

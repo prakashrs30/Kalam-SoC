@@ -8,6 +8,7 @@ Purpose: adds 3 inputs
 
 ## Behaviour
 R1. <gives the sum of a,b,cin, give sample input>
+
 R2. <find the sample output in testbench and compare it with the result>
 
 ## Corner cases

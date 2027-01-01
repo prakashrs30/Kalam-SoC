@@ -7,7 +7,7 @@ Purpose: adds 3 inputs
 | a | in | 4 | gets the a input of 4 bit size |
 
 ## Behaviour
-R1. gives the sum of a,b,cin, testable requirement
+R1. <gives the sum of a,b,cin, give sample input and find the sum and carry out value>
 R2. <...>
 
 ## Corner cases

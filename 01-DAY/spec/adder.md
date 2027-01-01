@@ -1,13 +1,13 @@
-# Block: <name>
-Purpose: <one sentence>
+# Block: adder
+Purpose: adds 3 inputs
 
 ## Ports
 | Name | Dir | Width | Description |
 |---|---|---|---|
-| <port> | <in/out> | <bits> | <meaning> |
+| a | in | 4 | gets the a input of 4 bit size |
 
 ## Behaviour
-R1. <numbered, testable requirement>
+R1. gives the sum of a,b,cin, testable requirement
 R2. <...>
 
 ## Corner cases

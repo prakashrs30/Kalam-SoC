@@ -1,4 +1,5 @@
-odule adder #(parameter int W = 4) (
+// A1 adder: W-bit adder with carry in and carry out.
+module adder #(parameter int W = 4) (
   input  logic [W-1:0] a,
   input  logic [W-1:0] b,
   input  logic         cin,

@@ -1,3 +1,4 @@
+// rv32i_pkg.sv - A1: RV32I opcodes, enums, and packed instruction-format structs.
 package rv32i_pkg;
 
   // RV32I base opcodes, instruction bits [6:0]

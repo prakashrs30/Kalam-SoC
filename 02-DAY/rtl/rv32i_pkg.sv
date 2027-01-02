@@ -45,6 +45,13 @@ package rv32i_pkg;
     logic [6:0] opcode;
   } r_type_t;
   typedef struct packed {
+    logic [11:0] imm11_0;
+    logic [4:0]  rs1;
+    logic [2:0]  funct3;
+    logic [4:0]  rd;
+    logic [6:0]  opcode;
+  } i_type_t;
+  typedef struct packed {
     logic [6:0] imm11_5;
     logic [4:0] rs2;
     logic [4:0] rs1;

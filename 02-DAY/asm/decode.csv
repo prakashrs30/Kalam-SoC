@@ -8,9 +8,9 @@
 # The example row is not graded. Keep the header line and the order of the columns.
 word,format,opcode,rd,rs1,rs2,funct3,funct7,imm
 example,R,0110011,x10,x11,x12,000,0100000,-
-00000293,,,,,,,,
-00100313,,,,,,,,
-00b00393,,,,,,,,
+00000293,I,0010011,x5,x0,-,000,-,0
+00100313,I,0010011,x6,x0,-,000,-,1
+00b00393,I,0010011,x7,x0,-,000,-,11
 006282b3,,,,,,,,
 00130313,,,,,,,,
 fe734ce3,,,,,,,,

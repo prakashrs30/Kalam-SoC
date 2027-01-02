@@ -4,11 +4,10 @@
   "score": 10,
   "max": 10,
   "parts": {
-    "decode": {
+    "lint": {
       "points": 10,
       "max": 10,
-      "passed": 10,
-      "total": 10
+      "warnings": 0
     }
   }
 }
